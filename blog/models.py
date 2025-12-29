@@ -9,7 +9,7 @@ class Post(models.Model):
         on_delete=models.CASCADE
     )
     title = models.CharField(max_length=200)
-    category = models.CharField(max_length=100)
+    category = models.CharField(max_length=100, default="Umum")
     text = HTMLField()
     created_date = models.DateTimeField(default=timezone.now)
     published_date = models.DateTimeField(blank=True, null=True)
